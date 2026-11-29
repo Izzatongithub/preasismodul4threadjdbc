@@ -2,7 +2,7 @@
     "java.project.sourcePaths": ["src"],
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": [
-        "src/preAsisModul4ThreadJDBC/lib/**/*.jar",
+        "src/preAsisModul4ThreadJDBC29/lib/**/*.jar",
         "Driver/**/*.jar",
         "lib/**/*.jar"
     ]
